@@ -587,12 +587,18 @@ Garcia-Vargas Family"</p>
           <span class="chip" data-dest="wdw">🏰 Walt Disney World</span>
           <span class="chip" data-dest="disneyland">✨ Disneyland</span>
           <span class="chip" data-dest="dlp">🗼 Disneyland Paris</span>
+          <span class="chip" data-dest="seaworld">🐬 SeaWorld Vacations</span>
+          <span class="chip" data-dest="busch">🎡 Busch Gardens Vacations</span>
           <span class="chip" data-dest="dcl">🚢 Disney Cruise Line</span>
           <span class="chip" data-dest="royal">⚓ Royal Caribbean</span>
           <span class="chip" data-dest="norwegian">🛳 Norwegian Cruise Line</span>
           <span class="chip" data-dest="msc">🌊 MSC Cruises</span>
           <span class="chip" data-dest="celebrity">⭐ Celebrity Cruises</span>
           <span class="chip" data-dest="virgin">💋 Virgin Voyages</span>
+          <span class="chip" data-dest="carnival">🎉 Carnival Cruises</span>
+          <span class="chip" data-dest="princess">👑 Princess Cruises</span>
+          <span class="chip" data-dest="explora">🧭 Explora Journeys</span>
+          <span class="chip" data-dest="ama">🏞 AMA Waterways (River Cruises)</span>
           <span class="chip" data-dest="allinclusive">🌴 All Inclusive</span>
           <span class="chip" data-dest="palace">🏖 Palace Resorts</span>
           <span class="chip" data-dest="europe">🗺 Europe</span>
@@ -640,7 +646,7 @@ Garcia-Vargas Family"</p>
         <div class="hint">Select all that apply — helps us personalise your Universal itinerary!</div>
       </div>
 
-      <!-- CRUISE ENTERTAINMENT — shows for any cruise line -->
+      <!-- CRUISE ENTERTAINMENT — shows for any ocean cruise line -->
       <div class="form-section dest-section" id="section-cruise-chars">
         <div class="section-label">🚢 Cruise entertainment preferences</div>
         <div class="chip-group">
@@ -723,6 +729,82 @@ Garcia-Vargas Family"</p>
         </div>
       </div>
 
+      <!-- SEAWORLD & BUSCH GARDENS — shows for SeaWorld Vacations / Busch Gardens Vacations -->
+      <div class="form-section dest-section" id="section-themepark">
+        <div class="section-label">🐬 SeaWorld &amp; Busch Gardens preferences</div>
+        <div class="field" style="margin-bottom:0.75rem">
+          <label>Which parks interest you?</label>
+          <div class="chip-group" style="margin-top:0.4rem">
+            <div class="chip-divider" style="border-top:none;margin-top:0">SEAWORLD</div>
+            <span class="chip">SeaWorld Orlando</span>
+            <span class="chip">Aquatica Orlando</span>
+            <span class="chip">Discovery Cove</span>
+            <span class="chip">SeaWorld San Diego</span>
+            <span class="chip">SeaWorld San Antonio</span>
+
+            <div class="chip-divider">BUSCH GARDENS</div>
+            <span class="chip">Busch Gardens Tampa Bay</span>
+            <span class="chip">Busch Gardens Williamsburg</span>
+
+            <div class="chip-divider">NOT SURE YET</div>
+            <span class="chip">Open to suggestions</span>
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:0.75rem">
+          <label>What are you most excited about?</label>
+          <div class="chip-group" style="margin-top:0.4rem">
+            <span class="chip">🎢 Roller Coasters &amp; Thrill Rides</span>
+            <span class="chip">🐧 Animal Encounters</span>
+            <span class="chip">🌊 Water Park Fun</span>
+            <span class="chip">👨‍👩‍👧 Kids' Rides &amp; Shows</span>
+            <span class="chip">🍽 Dining Experiences</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="park-notes">Anything specific you'd like to do or experience?</label>
+          <textarea id="park-notes" placeholder="e.g. animal encounters, dining plans, front-of-line passes..."></textarea>
+        </div>
+      </div>
+
+      <!-- RIVER CRUISE PREFERENCES — shows for AMA Waterways -->
+      <div class="form-section dest-section" id="section-river">
+        <div class="section-label">🏞 River cruise preferences — AMA Waterways</div>
+        <p style="font-size:0.8rem;color:var(--gray-text);margin-bottom:0.75rem">Help us find the perfect river cruise for you!</p>
+
+        <div class="field" style="margin-bottom:0.75rem">
+          <label>Preferred river / region</label>
+          <div class="chip-group" style="margin-top:0.4rem">
+            <span class="chip">🏰 Danube</span>
+            <span class="chip">🍇 Rhine</span>
+            <span class="chip">🥐 Seine (France)</span>
+            <span class="chip">🍷 Rhône / Provence</span>
+            <span class="chip">🍾 Douro (Portugal)</span>
+            <span class="chip">🌲 Main &amp; Moselle</span>
+            <span class="chip">🐘 Mekong (Southeast Asia)</span>
+            <span class="chip">🏺 Nile (Egypt)</span>
+            <span class="chip">🎄 Christmas Markets</span>
+            <span class="chip">✈ Open to suggestions</span>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:0.75rem">
+          <label>Preferred stateroom type</label>
+          <div class="chip-group" style="margin-top:0.4rem">
+            <span class="chip">🛏 Standard Stateroom</span>
+            <span class="chip">🌊 French Balcony</span>
+            <span class="chip">🌅 Twin Balcony</span>
+            <span class="chip">👑 Suite</span>
+            <span class="chip">💚 No preference</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="river-notes">Anything else we should know about your river cruise?</label>
+          <input type="text" id="river-notes" placeholder="e.g. excursions, pre/post stays, air included..." />
+        </div>
+        <div class="hint">River cruises usually start in a city rather than a port, so no departure port is needed — we'll help you pick the best itinerary and start city.</div>
+      </div>
+
       <!-- CRUISE PREFERENCES -->
       <div class="form-section dest-section" id="section-cruise">
         <div class="section-label">🚢 Cruise preferences</div>
@@ -791,6 +873,8 @@ Garcia-Vargas Family"</p>
             <div class="loyalty-field"><label>Norwegian Cruise Line (Latitudes)</label><input type="text" placeholder="Latitudes Rewards number" /></div>
             <div class="loyalty-field"><label>MSC Cruises (MSC Voyagers)</label><input type="text" placeholder="MSC Voyagers number" /></div>
             <div class="loyalty-field"><label>Virgin Voyages (The Sailor)</label><input type="text" placeholder="Sailor number" /></div>
+            <div class="loyalty-field"><label>Carnival Cruise Line (VIFP Club)</label><input type="text" placeholder="VIFP Club number" /></div>
+            <div class="loyalty-field"><label>Princess Cruises (Captain's Circle)</label><input type="text" placeholder="Captain's Circle number" /></div>
             <div class="loyalty-field"><label>Other loyalty program</label><input type="text" placeholder="Program name &amp; number" /></div>
           </div>
         </div>
@@ -1099,7 +1183,12 @@ Garcia-Vargas Family"</p>
   }
 
   // ── DESTINATION CHIPS ──
-  const cruiseDests      = ['dcl','royal','norwegian','msc','celebrity','virgin'];
+  // Ocean cruise lines (show cruise preferences + required departure port)
+  const cruiseDests      = ['dcl','royal','norwegian','msc','celebrity','virgin','carnival','princess','explora'];
+  // River cruises (own section, no departure port)
+  const riverDests       = ['ama'];
+  // SeaWorld / Busch Gardens theme park vacations
+  const parkDests        = ['seaworld','busch'];
   const disneyDests      = ['wdw','disneyland','dlp','dcl'];
   const universalDests   = ['universal-orlando','universal-hollywood','universal-kids'];
 
@@ -1113,12 +1202,16 @@ Garcia-Vargas Family"</p>
   function updateDestSections() {
     const selected = [...document.querySelectorAll('#dest-chips .chip.selected')].map(c => c.dataset.dest);
     const isCruise      = selected.some(d => cruiseDests.includes(d));
+    const isRiver       = selected.some(d => riverDests.includes(d));
+    const isPark        = selected.some(d => parkDests.includes(d));
     const isDisney      = selected.some(d => disneyDests.includes(d));
     const isUniversal   = selected.some(d => universalDests.includes(d));
     const isAllInclusive= selected.includes('allinclusive');
     const isUKids       = selected.includes('universal-kids');
 
     document.getElementById('section-cruise').classList.toggle('show', isCruise);
+    document.getElementById('section-river').classList.toggle('show', isRiver);
+    document.getElementById('section-themepark').classList.toggle('show', isPark);
     document.getElementById('section-universal-kids').classList.toggle('show', isUKids);
     document.getElementById('section-disney-chars').classList.toggle('show', isDisney);
     document.getElementById('section-universal-chars').classList.toggle('show', isUniversal);
@@ -1225,6 +1318,10 @@ Garcia-Vargas Family"</p>
     formData.append('Cruise Entertainment', pick('section-cruise-chars'));
     formData.append('Cruise Preferences (region, stateroom, location)', pick('section-cruise'));
     formData.append('Ports of Call', document.getElementById('ports').value);
+    formData.append('River Cruise Preferences (AMA Waterways)', pick('section-river'));
+    formData.append('River Cruise Notes', document.getElementById('river-notes').value);
+    formData.append('Theme Park Preferences (SeaWorld / Busch Gardens)', pick('section-themepark'));
+    formData.append('Theme Park Notes', document.getElementById('park-notes').value);
     formData.append('All Inclusive Preferences', pick('section-allinclusive-chars'));
     formData.append('Palace Resorts', [...document.querySelectorAll('#palace-chips .chip.selected')].map(c => c.textContent.trim()).join(', '));
     formData.append('Departure Port', document.getElementById('departure-port').value);
